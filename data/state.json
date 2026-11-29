@@ -396,7 +396,10 @@
   "p:nyc-Q00931838": "2026-11-27",
   "p:nyc-M01473601": "2026-11-27",
   "n:947da04c42d2": "2026-11-28",
-  "n:8a504d556284": "2026-11-28"
+  "n:8a504d556284": "2026-11-28",
+  "n:63ed64103c18": "2026-11-29",
+  "n:ff21cdfa1bf8": "2026-11-29",
+  "p:chi-101087450": "2026-11-29"
  },
  "pages": {
   "e33": {
@@ -416,8 +419,8 @@
    "changedAt": null
   },
   "e32": {
-   "hash": "00e85e058849",
-   "changedAt": "2026-11-28"
+   "hash": "f7cde66b0c7c",
+   "changedAt": "2026-11-29"
   },
   "e6": {
    "hash": "a08299a81ebd",
@@ -460,8 +463,8 @@
    "changedAt": "2026-11-28"
   },
   "e26": {
-   "hash": "f86ac9260d3c",
-   "changedAt": "2026-11-28"
+   "hash": "a661a0ecc1c3",
+   "changedAt": "2026-11-29"
   },
   "e1": {
    "hash": null,
@@ -516,8 +519,8 @@
    "changedAt": "2026-11-20"
   },
   "e2": {
-   "hash": "8532f582f1ff",
-   "changedAt": "2026-11-28"
+   "hash": "ad59e2c4a46e",
+   "changedAt": "2026-11-29"
   },
   "e36": {
    "hash": "fc28a545b0e4",
@@ -532,24 +535,24 @@
    "changedAt": "2026-11-25"
   },
   "e22": {
-   "hash": "1b4c9099e69a",
-   "changedAt": "2026-11-28"
+   "hash": "c5ab1b1021d9",
+   "changedAt": "2026-11-29"
   },
   "e37": {
    "hash": null,
    "changedAt": null
   },
   "e23": {
-   "hash": "60013e449051",
-   "changedAt": "2026-11-28"
+   "hash": "21632d73785b",
+   "changedAt": "2026-11-29"
   },
   "e42": {
    "hash": "45bac9a9ba05",
    "changedAt": null
   },
   "e35": {
-   "hash": "140fc568435d",
-   "changedAt": "2026-11-28"
+   "hash": "fca75f020d53",
+   "changedAt": "2026-11-29"
   },
   "e30": {
    "hash": "0994a425d394",
@@ -897,6 +900,21 @@
    "newProjects": 0,
    "projectValue": 2157284337.9000006,
    "delays": 16,
+   "dataCenters": 6,
+   "accountsWithLive": 4,
+   "discovered": 24,
+   "newDiscovered": 0
+  },
+  {
+   "date": "2026-11-29",
+   "sources": 10,
+   "sourcesOk": 10,
+   "signals": 32,
+   "newSignals": 2,
+   "projects": 152,
+   "newProjects": 1,
+   "projectValue": 2128905396.5000005,
+   "delays": 13,
    "dataCenters": 6,
    "accountsWithLive": 4,
    "discovered": 24,
