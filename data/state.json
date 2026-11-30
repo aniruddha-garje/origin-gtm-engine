@@ -399,7 +399,9 @@
   "n:8a504d556284": "2026-11-28",
   "n:63ed64103c18": "2026-11-29",
   "n:ff21cdfa1bf8": "2026-11-29",
-  "p:chi-101087450": "2026-11-29"
+  "p:chi-101087450": "2026-11-29",
+  "p:nyc-B00781447": "2026-11-30",
+  "p:nyc-M01158896": "2026-11-30"
  },
  "pages": {
   "e33": {
@@ -419,20 +421,20 @@
    "changedAt": null
   },
   "e32": {
-   "hash": "f7cde66b0c7c",
-   "changedAt": "2026-11-29"
+   "hash": "910713b45cbe",
+   "changedAt": "2026-11-30"
   },
   "e6": {
    "hash": "a08299a81ebd",
    "changedAt": "2026-11-21"
   },
   "e13": {
-   "hash": "10bee55718c4",
-   "changedAt": "2026-11-26"
+   "hash": "4100b97e8767",
+   "changedAt": "2026-11-30"
   },
   "e31": {
-   "hash": "e892f18933a7",
-   "changedAt": "2026-11-26"
+   "hash": "263e900ae8ef",
+   "changedAt": "2026-11-30"
   },
   "e12": {
    "hash": "261af25b425b",
@@ -459,12 +461,12 @@
    "changedAt": "2026-11-21"
   },
   "e19": {
-   "hash": "326a74a1a4d5",
-   "changedAt": "2026-11-28"
+   "hash": "c81e5aea5b4b",
+   "changedAt": "2026-11-30"
   },
   "e26": {
-   "hash": "a661a0ecc1c3",
-   "changedAt": "2026-11-29"
+   "hash": "a8ce0a4e4d49",
+   "changedAt": "2026-11-30"
   },
   "e1": {
    "hash": null,
@@ -519,8 +521,8 @@
    "changedAt": "2026-11-20"
   },
   "e2": {
-   "hash": "ad59e2c4a46e",
-   "changedAt": "2026-11-29"
+   "hash": "ff7343ea60db",
+   "changedAt": "2026-11-30"
   },
   "e36": {
    "hash": "fc28a545b0e4",
@@ -535,16 +537,16 @@
    "changedAt": "2026-11-25"
   },
   "e22": {
-   "hash": "c5ab1b1021d9",
-   "changedAt": "2026-11-29"
+   "hash": "6e0d4ff056fa",
+   "changedAt": "2026-11-30"
   },
   "e37": {
    "hash": null,
    "changedAt": null
   },
   "e23": {
-   "hash": "21632d73785b",
-   "changedAt": "2026-11-29"
+   "hash": "60013e449051",
+   "changedAt": "2026-11-30"
   },
   "e42": {
    "hash": "45bac9a9ba05",
@@ -916,6 +918,21 @@
    "projectValue": 2128905396.5000005,
    "delays": 13,
    "dataCenters": 6,
+   "accountsWithLive": 4,
+   "discovered": 24,
+   "newDiscovered": 0
+  },
+  {
+   "date": "2026-11-30",
+   "sources": 10,
+   "sourcesOk": 9,
+   "signals": 31,
+   "newSignals": 0,
+   "projects": 132,
+   "newProjects": 2,
+   "projectValue": 1062977867.5,
+   "delays": 10,
+   "dataCenters": 0,
    "accountsWithLive": 4,
    "discovered": 24,
    "newDiscovered": 0
