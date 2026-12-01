@@ -401,7 +401,14 @@
   "n:ff21cdfa1bf8": "2026-11-29",
   "p:chi-101087450": "2026-11-29",
   "p:nyc-B00781447": "2026-11-30",
-  "p:nyc-M01158896": "2026-11-30"
+  "p:nyc-M01158896": "2026-11-30",
+  "n:9954452bd8e2": "2026-12-01",
+  "n:a299199df35f": "2026-12-01",
+  "p:nyc-B01208452": "2026-12-01",
+  "p:nyc-M01243393": "2026-12-01",
+  "p:chi-101083963": "2026-12-01",
+  "p:sea-7145474-CN": "2026-12-01",
+  "p:nyc-M01154826": "2026-12-01"
  },
  "pages": {
   "e33": {
@@ -421,8 +428,8 @@
    "changedAt": null
   },
   "e32": {
-   "hash": "910713b45cbe",
-   "changedAt": "2026-11-30"
+   "hash": "26688f62938b",
+   "changedAt": "2026-12-01"
   },
   "e6": {
    "hash": "a08299a81ebd",
@@ -437,12 +444,12 @@
    "changedAt": "2026-11-30"
   },
   "e12": {
-   "hash": "261af25b425b",
-   "changedAt": "2026-11-26"
+   "hash": "66b8999cf902",
+   "changedAt": "2026-12-01"
   },
   "e16": {
-   "hash": "c3b94c7dd55d",
-   "changedAt": "2026-11-13"
+   "hash": "3442e7ec9953",
+   "changedAt": "2026-12-01"
   },
   "e7": {
    "hash": "99c75cfc453c",
@@ -465,20 +472,20 @@
    "changedAt": "2026-11-30"
   },
   "e26": {
-   "hash": "a8ce0a4e4d49",
-   "changedAt": "2026-11-30"
+   "hash": "c1bf3fc8ef3e",
+   "changedAt": "2026-12-01"
   },
   "e1": {
    "hash": null,
    "changedAt": null
   },
   "e18": {
-   "hash": "f77f88107440",
-   "changedAt": "2026-11-18"
+   "hash": "686e197f3ccc",
+   "changedAt": "2026-12-01"
   },
   "e17": {
-   "hash": "48f4a19db0b0",
-   "changedAt": null
+   "hash": "96a10d073923",
+   "changedAt": "2026-12-01"
   },
   "e24": {
    "hash": "9fb0358f17a0",
@@ -493,8 +500,8 @@
    "changedAt": null
   },
   "e5": {
-   "hash": "7d9711a74faf",
-   "changedAt": "2026-11-10"
+   "hash": "689068ba885c",
+   "changedAt": "2026-12-01"
   },
   "e21": {
    "hash": "305dcda86d64",
@@ -521,8 +528,8 @@
    "changedAt": "2026-11-20"
   },
   "e2": {
-   "hash": "ff7343ea60db",
-   "changedAt": "2026-11-30"
+   "hash": "fd3749521072",
+   "changedAt": "2026-12-01"
   },
   "e36": {
    "hash": "fc28a545b0e4",
@@ -537,16 +544,16 @@
    "changedAt": "2026-11-25"
   },
   "e22": {
-   "hash": "6e0d4ff056fa",
-   "changedAt": "2026-11-30"
+   "hash": "0062bef99e16",
+   "changedAt": "2026-12-01"
   },
   "e37": {
    "hash": null,
    "changedAt": null
   },
   "e23": {
-   "hash": "60013e449051",
-   "changedAt": "2026-11-30"
+   "hash": "19f95f61d880",
+   "changedAt": "2026-12-01"
   },
   "e42": {
    "hash": "45bac9a9ba05",
@@ -932,6 +939,21 @@
    "newProjects": 2,
    "projectValue": 1062977867.5,
    "delays": 10,
+   "dataCenters": 0,
+   "accountsWithLive": 4,
+   "discovered": 24,
+   "newDiscovered": 0
+  },
+  {
+   "date": "2026-12-01",
+   "sources": 10,
+   "sourcesOk": 9,
+   "signals": 35,
+   "newSignals": 2,
+   "projects": 137,
+   "newProjects": 5,
+   "projectValue": 1109247507.5000002,
+   "delays": 13,
    "dataCenters": 0,
    "accountsWithLive": 4,
    "discovered": 24,
